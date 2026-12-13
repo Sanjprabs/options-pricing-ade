@@ -1,0 +1,23 @@
+\begin{table}[h!]
+\centering
+\caption{Runtime and accuracy of the double-sweep ADE, Saul'yev ADE and LSMC (American put, $S_0=90$, $\delta_0=0.1$). For ADE the error is $|V-V_{\mathrm{ref}}|$; for LSMC the entry is the standard error. Best of 3 runs for ADE, single run for LSMC.}
+\label{tab:runtime}
+\begin{tabular}{llccc}
+\hline
+Method & Configuration & Price & $|$Error$|$ / SE & Time (s) \\
+\hline
+Double sweep & $N_Y=50,\ N_T=300$ & 11.871060 & $2.2\times10^{-2}$ & 0.093 \\
+Saul'yev & $N_Y=50,\ N_T=300$ & 11.871068 & $2.2\times10^{-2}$ & 0.050 \\
+Double sweep & $N_Y=100,\ N_T=600$ & 11.890661 & $2.1\times10^{-3}$ & 0.749 \\
+Saul'yev & $N_Y=100,\ N_T=600$ & 11.890665 & $2.1\times10^{-3}$ & 0.410 \\
+Double sweep & $N_Y=200,\ N_T=600$ & 11.890822 & $1.9\times10^{-3}$ & 2.986 \\
+Saul'yev & $N_Y=200,\ N_T=600$ & 11.890830 & $1.9\times10^{-3}$ & 1.655 \\
+Double sweep & $N_Y=200,\ N_T=1200$ & 11.891584 & $1.2\times10^{-3}$ & 6.016 \\
+Saul'yev & $N_Y=200,\ N_T=1200$ & 11.891587 & $1.2\times10^{-3}$ & 3.267 \\
+\hline
+LSMC & $M=10000$ & 11.748205 & $\pm0.0708$ & 0.088 \\
+LSMC & $M=50000$ & 11.885018 & $\pm0.0327$ & 0.632 \\
+LSMC & $M=250000$ & 11.888911 & $\pm0.0144$ & 3.365 \\
+\hline
+\end{tabular}
+\end{table}
